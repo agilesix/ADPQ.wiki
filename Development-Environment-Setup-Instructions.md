@@ -56,13 +56,17 @@ Eg:
 
 `docker-compose -f docker-compose-development.yml run web bundle install`
 
-To seed the database with user, articles, etc:
+To seed the database with users, articles, etc:
 
 `docker-compose -f docker-compose-development.yml run web rake db:seed`
 
 For working in the image, use:
 
 `docker-compose -f docker-compose-development.yml run web bash`
+
+To run rswag to swaggerize the app:
+
+`docker-compose -f docker-compose-development.yml rake rswag:specs:swaggerize`
 
 #### How to run tests
 In order to run the tests, the test environment must be built first. This environment includes browsers and settings for testing purposes.
@@ -76,7 +80,7 @@ In order to run the tests, the test environment must be built first. This enviro
 ## Set up Frontend for development
 
 #### Dependencies
-- If you wish to use the `API`, the `backend` project must be running
+- If you wish to use the `API`, the `backend` project must be running (step 5 of the backend setup)
 
 ### Within the command line:
 
