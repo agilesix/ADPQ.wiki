@@ -1,5 +1,7 @@
 Environments:
 
+QA:
+
 http://lightning-angular-docker.us-west-2.elasticbeanstalk.com/
 
 Backend:
