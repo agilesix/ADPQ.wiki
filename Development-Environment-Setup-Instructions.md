@@ -60,7 +60,7 @@ To seed the database with users, articles, etc:
 
 `docker-compose -f docker-compose-development.yml run web rake db:seed`
 
-For working in the image, use:
+For working in the container, use:
 
 `docker-compose -f docker-compose-development.yml run web bash`
 
