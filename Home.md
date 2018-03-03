@@ -1,8 +1,7 @@
-Environments:
+## Environments:
+### QA
 
-QA:
-
-http://lightning-angular-docker.us-west-2.elasticbeanstalk.com/
+https://qa-a2.agile6.com/
 
 Backend:
 https://lightning-rails-docker.us-west-2.elasticbeanstalk.com/
@@ -10,7 +9,18 @@ https://lightning-rails-docker.us-west-2.elasticbeanstalk.com/
 Swagger:
 https://lightning-rails-docker.us-west-2.elasticbeanstalk.com/api-docs
 
-Logins:
+---
+### Prod
+https://a2.agile6.com/
+
+Backend:
+http://prod-agilesix-adpq-2018-backend.us-west-2.elasticbeanstalk.com
+
+Swagger:
+https://prod-agilesix-adpq-2018-backend.us-west-2.elasticbeanstalk.com/api-docs
+
+---
+### Logins:
 
 Dan - Admin role
 
@@ -33,5 +43,5 @@ Admin - Admin role
 admin@a2tool.com / admina2tool
 
 
-You can also register for the site, but, as of now, your user will not get a role.
+You can also register for the site, but, your user will get the `Contributor` role.
 
