@@ -1,3 +1,12 @@
+# A2 - Agile Acquisition Tool
+
+![A2 Landing Page](https://github.com/agilesix/ADPQ/blob/PO_branch/artifacts/A2%20Landing.png)
+
+## Watch Demo:
+
+<a href="https://youtu.be/t6E5LPOjyVw" target="_blank"><img src="http://img.youtube.com/vi/t6E5LPOjyVw/0.jpg" 
+alt="Demo of A2" width="560" height="480" border="10" /></a>
+---
 ## Environments:
 ### QA
 
