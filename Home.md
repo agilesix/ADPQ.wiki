@@ -31,19 +31,19 @@ https://prod-agilesix-adpq-2018-backend.us-west-2.elasticbeanstalk.com/api-docs
 ---
 ### Logins:
 
-Dan - Admin role
+Dan - Librarian / Admin role
 
 dan@a2tool.com / dana2tool
 
-Chris - Admin role
+Chris - Librarian / Admin role
 
 chris@a2tool.com / chrisa2tool
 
-Bob - Contributor role
+Bob - Contracting Professional / Contributor role
 
 bob@a2tool.com / boba2tool
 
-Tanya - Contributor role
+Tanya -  Contracting Professional / Contributor role
 
 tanya@a2tool.com / tanyaa2tool
 
@@ -52,5 +52,5 @@ Admin - Admin role
 admin@a2tool.com / admina2tool
 
 
-You can also register for the site, but, your user will get the `Contributor` role.
+You can also register for the site, but, your user will get the ` Contracting Professional / Contributor` role.
 
