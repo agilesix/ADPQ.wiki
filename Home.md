@@ -57,7 +57,9 @@ You can also register for the site, but, your user will get the ` Contracting Pr
 Useful links:
 
 Product and Sprint Backlog (In Trello) - https://trello.com/b/Ww8O7aX7/adpq2018
+
 File store (Google Drive) - https://drive.google.com/drive/folders/1BJfAMKdiNbSL4vZHQaMMj5UNof1uIT2M
+
 Personas - https://app.xtensio.com/folio/y0wgeokr
 
 For any other questions please contact the Product Owner - Robert Rasmussen (619)395-1422, robert.rasmussen@agile6.com
